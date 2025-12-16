@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "ecoles",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "1774850493", "code": 2082, "fclass": "school", "name": "Sainte Marie" }, "geometry": { "type": "Point", "coordinates": [ -16.2245781, 15.622383 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1810658536", "code": 2082, "fclass": "school", "name": "Daara coranique Alou Moussa" }, "geometry": { "type": "Point", "coordinates": [ -16.2165539, 15.6402012 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1810658537", "code": 2082, "fclass": "school", "name": "Daara coranique Siradjoudine" }, "geometry": { "type": "Point", "coordinates": [ -16.2198571, 15.635053 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1810658538", "code": 2082, "fclass": "school", "name": "Ecole Franco-Arabe Tawfekh" }, "geometry": { "type": "Point", "coordinates": [ -16.2196904, 15.6386182 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1810658540", "code": 2082, "fclass": "school", "name": "Ecole Elémentaire Franco-Arabe public" }, "geometry": { "type": "Point", "coordinates": [ -16.2209339, 15.6337961 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1810658541", "code": 2082, "fclass": "school", "name": "Franco-Arabe Cheikh Kébé" }, "geometry": { "type": "Point", "coordinates": [ -16.2193351, 15.6338799 ] } },
+{ "type": "Feature", "properties": { "osm_id": "1833426963", "code": 2082, "fclass": "school", "name": "SOS" }, "geometry": { "type": "Point", "coordinates": [ -16.2085968, 15.6174819 ] } },
+{ "type": "Feature", "properties": { "osm_id": "7205272332", "code": 2082, "fclass": "school", "name": "Ecole Primaire de Mbaye Mbaye Bal" }, "geometry": { "type": "Point", "coordinates": [ -16.3653079, 15.6776495 ] } },
+{ "type": "Feature", "properties": { "osm_id": "7205272555", "code": 2082, "fclass": "school", "name": "Ecole Primaire de Santiou Baiti Rip" }, "geometry": { "type": "Point", "coordinates": [ -16.3511847, 15.6776643 ] } },
+{ "type": "Feature", "properties": { "osm_id": "7210911479", "code": 2082, "fclass": "school", "name": "École primaire de Modou Khari" }, "geometry": { "type": "Point", "coordinates": [ -16.3043064, 15.6486959 ] } },
+{ "type": "Feature", "properties": { "osm_id": "8827425885", "code": 2082, "fclass": "school", "name": "CEM DE SYER" }, "geometry": { "type": "Point", "coordinates": [ -15.8822861, 16.1292486 ] } },
+{ "type": "Feature", "properties": { "osm_id": "9795233069", "code": 2082, "fclass": "school", "name": "Ecole elementaire de Niayam" }, "geometry": { "type": "Point", "coordinates": [ -16.5430791, 15.7374592 ] } }
+]
+}
